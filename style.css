@@ -1,0 +1,56 @@
+/* General Setup */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    color: #666; /* Muted gray for general text */
+}
+
+/* Header Styling */
+h1 {
+    color: #a65d4a; /* Rust/Reddish color from the image */
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    background-color: #dccbcb;
+}
+
+/* Navigation Links */
+ul {
+    list-style-type: disc;
+    padding-left: 40px;
+    /* background-color: #988989; */
+}
+
+li a {
+    color: #6b8e23; /* Olive green color */
+    text-decoration: underline;
+    font-size: 1.2rem;
+    line-height: 1.6;
+    background-color: rgb(172, 177, 182);
+}
+
+.intro-text, .sub-text {
+    margin-top: 20px;
+}
+
+.inner-box {
+    background-color: white; /* Very light gray bar */
+    padding: 10px;
+    margin-top: 15px;
+    border-top: 1px solid #ddd;
+}
+
+.highlight-text {
+    color: #d4af37; /* Golden/Yellow inner text */
+    margin: 0;
+    font-weight: bold;
+}
+
+ footer {
+    margin-top: 30px;
+    border-top: 1px solid #ccc;
+    padding-top: 10px;
+    color: #999;
+    font-size: 0.9rem;
+}
