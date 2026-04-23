@@ -34,12 +34,7 @@ li a {
     margin-top: 20px;
 }
 
-.inner-box {
-    background-color: white; /* Very light gray bar */
-    padding: 10px;
-    margin-top: 15px;
-    border-top: 1px solid #ddd;
-}
+
 
 .highlight-text {
     color: #d4af37; /* Golden/Yellow inner text */
